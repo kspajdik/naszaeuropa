@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Biuro Rachunkowe Gdańsk</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --blue:#1558c6;
+    --blue-dark:#082b7f;
+    --yellow:#d7b14a;
+    --text:#334155;
+    --light:#eef2f6;
+    --border:#dde4ec;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#fff;
+    font-family:'Montserrat',sans-serif;
+    color:var(--text);
+    line-height:1.7;
+}
+
+.container{
+    width:100%;
+    margin:0;
+    background:#fff;
+}
+
+.banner{
+    width:100%;
+}
+
+.banner img{
+    display:block;
+    width:100%;
+    height:auto;
+}
+
+/* MENU */
+
+.main-menu{
+    background:var(--blue-dark);
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.main-menu ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.main-menu a{
+    display:block;
+    padding:18px 35px;
+    color:#fff;
+    text-decoration:none;
+    font-weight:600;
+    transition:.25s;
+}
+
+.main-menu a:hover{
+    background:var(--blue);
+}
+
+.content{
+    padding:40px 50px 60px;
+}
+
+/* INTRO */
+
+.intro h1{
+    color:var(--blue-dark);
+    font-size:42px;
+    font-weight:700;
+    line-height:1.2;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.intro-subtitle{
+    text-align:center;
+    color:#64748b;
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.intro-subtitle::after{
+    content:"";
+    display:block;
+    width:100px;
+    height:4px;
+    background:var(--yellow);
+    border-radius:20px;
+    margin:18px auto 0;
+}
+
+.intro-text{
+    text-align:center;
+    width:100%;
+    max-width:none;
+    margin:0 0 20px;
+}
+
+/* NAGŁÓWKI */
+
+.section-title{
+    position:relative;
+    margin-top:50px;
+    margin-bottom:25px;
+    color:var(--blue-dark);
+    font-size:30px;
+    font-weight:700;
+    padding-bottom:10px;
+    text-align:center;
+}
+
+.section-title::after{
+    content:"";
+    width:60px;
+    height:3px;
+    background:var(--yellow);
+
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    bottom:0;
+}
+
+
+/* USŁUGI */
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:18px;
+}
+
+.service-box{
+    background:#fff;
+    border:1px solid var(--border);
+    border-top:4px solid var(--blue);
+    border-radius:8px;
+    padding:24px;
+    transition:.25s;
+}
+
+.service-box:hover{
+    transform:translateY(-2px);
+    box-shadow:0 15px 35px rgba(21,88,198,.08);
+}
+
+/* BENEFITY */
+
+.benefits{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.benefit{
+    background:#fff;
+    border:1px solid var(--border);
+    border-top:4px solid var(--blue);
+    border-left:none;
+    border-radius:8px;
+    padding:25px;
+    text-align:center;
+}
+
+.benefit strong{
+    display:block;
+    margin-bottom:6px;
+    color:var(--blue-dark);
+}
+
+/* KONTAKT */
+
+.contact-section{
+    background:#fafcff;
+    border:1px solid var(--border);
+    border-left:4px solid var(--blue-dark);
+    border-radius:8px;
+    padding:35px;
+}
+
+.contact-data{
+    margin-top:25px;
+    padding-top:20px;
+    border-top:1px solid var(--border);
+    color:var(--blue-dark);
+    font-size:18px;
+    font-weight:600;
+    line-height:2;
+}
+
+.contact-data::before{
+    content:"";
+    display:block;
+    width:50px;
+    height:3px;
+    background:var(--yellow);
+    margin-bottom:15px;
+}
+
+.footer{
+    text-align:center;
+    padding-top:35px;
+    margin-top:35px;
+    border-top:1px solid var(--border);
+    color:#64748b;
+    font-size:14px;
+}
+
+@media(max-width:768px){
+
+    .content{
+        padding:25px;
+    }
+
+    h1{
+        font-size:30px;
+    }
+
+    .section-title{
+        font-size:24px;
+    }
+
+    .benefits{
+        grid-template-columns:1fr;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="banner">
+        <img src="baner.png" alt="Biuro Rachunkowe Gdańsk">
+    </div>
+
+    <nav class="main-menu">
+        <ul>
+            <li><a href="index.html">Strona główna</a></li>
+            <li><a href="oferta.html">Oferta</a></li>
+	    <li><a href="cennik.html">Cennik</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <div class="content">
+
+        <div class="intro">
+
+            <h1>
+                Księgowość, podatki i płace dla przedsiębiorców
+            </h1>
+
+            <p class="intro-subtitle">
+                z Trójmiasta oraz z całej Polski
+            </p>
+
+            <p class="intro-text">
+            Stawiamy na stały kontakt, przejrzyste zasady współpracy oraz indywidualne podejście do każdego przedsiębiorcy. Obsługujemy jednoosobowe działalności gospodarcze, freelancerów oraz małe i średnie firmy. Oferujemy kompleksową obsługę księgową, kadrowo-płacową, a także wsparcie przy zakładaniu działalności gospodarczej.
+</p>
+<h2 class="section-title">Dlaczego warto?</h2>
+
+<div class="benefits">
+
+    <div class="benefit">
+        <strong>Indywidualne podejście</strong>
+        Każda firma otrzymuje obsługę dostosowaną do swoich potrzeb.
+    </div>
+
+    <div class="benefit">
+        <strong>Elektroniczny obieg dokumentów</strong>
+        Wygodna współpraca online z całej Polski.
+    </div>
+
+    <div class="benefit">
+        <strong>Bezpieczeństwo</strong>
+        Działamy zgodnie z obowiązującymi przepisami oraz posiadamy OC.
+    </div>
+
+</div>
+
+            </p>
+
+        </div>
+  <div class="footer">
+        © Fundacja Nasza Europa | Biuro Rachunkowe Gdańsk
+    </div>
+
+</div>
+
+</body>
+</html>
